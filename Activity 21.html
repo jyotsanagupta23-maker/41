@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Education</title>
+    <style>
+        nav {
+        background-color: aquamarine;
+        padding: 5px;
+    }
+    ul {
+        margin: 3px;
+        padding: 5px;
+        overflow: hidden;
+    }
+    li {
+        float: bottom;
+    }
+    li a {
+        display: block;
+    }
+    li a:hover {
+        background-color: rgb(231, 101, 14);
+    }
+    </style>
+</head>
+<body>
+    <h2>Some Educational Platforms</h2>
+    <nav>
+        <ul>
+            <li><a href="https://byjus.com/">Byjus</a></li>
+        </ul>
+    </nav>
+    <img class="myslides" src="https://play-lh.googleusercontent.com/7Ce16xDkZW-GmTSjvcfhBFQwe67Uu79Hzr-M4JAfvvq7qX_cTPsl7TcbhFZeW3MdpUGm" alt="byjus" width="300" height="200">
+
+    <nav>
+        <ul>
+            <li><a href="https://www.codingal.com/student/dashboard/">Codingal</a></li>
+        </ul>
+    </nav>
+    <img class="myslides" src="https://codingal.s3.amazonaws.com/media/organizations/2021/07/30/Penguin_Big_1h1oAO4.png"
+        alt="codingal" width="300" height="200">
+
+        <nav>
+            <ul>
+                <li><a href="https://www.curiousjr.com/marketing/Booster-1?utm_source=google&utm_medium=cpc&utm_campaign=PWG10CJr-VKT-India-Booster-Course-Google-Sales-SEM-CPR-Expanded-Keywords-NA-05-May-25&utm_term=online%20tuitions&utm_adgroupid=179206133459&utm_matchtype=p&utm_device=c&gad_source=1&gad_campaignid=22504606047&gbraid=0AAAAA99eX6RnHqLDmTa2vNY2fN2HVouXq&gclid=Cj0KCQiA6NTJBhDEARIsAB7QHD3ZkdiJ1VCfYzj-P7kK11MOYeXHAIVLAp5087v0S-PYc6LvmU8qHdoaAiU6EALw_wcB">CuriousJr</a></li>
+            </ul>
+        </nav>
+        <img class="myslides" src="https://play-lh.googleusercontent.com/a-j4drqyWPtt2LEbDOOunyqcZhUDeWMc6g65yA-2w-ldBPkXDi5T_RLmEIK1-q7ecA"
+            alt="CuriousJr" width="300" height="200">
+
+            <nav>
+                <ul>
+                    <li><a href="https://www.vedantu.com/">Vedantu</a></li>
+                </ul>
+            </nav>
+            <img class="myslides" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Vedantulogo_orange.png"
+                alt="vedantu" width="300" height="200">
+                <script>
+                    var myIndex = 0;
+                    carousel();
+                    function carousel() {
+                        var i;
+                        var x = document.getElementsByClassName("myslides");
+                        for (i = 0; i < x.length; i++) {
+                            x[i].style.display = "none";
+                        }
+                        myIndex++;
+                        if (myIndex > x.length) { myIndex = 1 }
+                        x[myIndex - 1].style.display = "block";
+                        setTimeout(carousel, 3000); // Change image every 5 second
+                    }
+                </script>
+</body>
+</html>
